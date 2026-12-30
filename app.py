@@ -1,4 +1,7 @@
-import requests
+import os
+import json
+import urllib.request
+import urllib.error
 from flask import Flask, request, jsonify, render_template_string
 
 app = Flask(__name__)
