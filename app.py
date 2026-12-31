@@ -171,7 +171,7 @@ def chat():
             url,
             headers={"x-goog-api-key": api_key},
             json=payload,
-            timeout=60
+            timeout=180
         )
         result.raise_for_status()
         answer = result.json()["candidates"][0]["content"]["parts"][0]["text"]
